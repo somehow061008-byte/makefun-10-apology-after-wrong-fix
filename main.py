@@ -1,3 +1,4 @@
+# Writes the confirmed entry text to /output/entry.txt
 import os
 
 ENTRY = "My apologies — I fixed the bug with total confidence, in the wrong file, in the wrong repo, and I have never been prouder of being wrong."
